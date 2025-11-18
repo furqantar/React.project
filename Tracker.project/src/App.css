@@ -1,0 +1,74 @@
+@import url('https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css');
+
+
+.app-container{
+  width: 500px;
+  margin: 40px;
+  background-color: wheat;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow:  0, 0, 8px rgba(0,0,0,1)
+}
+
+h1{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.expnse-form{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+
+.expnse-form input{
+  flex:1;
+  padding: 8px;
+}
+
+.expnse-form button{
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.expense-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-iteam {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.expense-iteam span{
+  margin-left: 20px;
+}
+
+.expense-iteam i{
+  background-color: whitesmoke;
+  padding: 5px;
+  font-size: 20px;
+  border-radius: 10px;
+  color: black;
+  
+}
+
+
+
+.no.expense{
+  text-align: center;
+  color: gainsboro;
+}
